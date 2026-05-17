@@ -43,7 +43,7 @@ export default function Sidebar({ userName }: SidebarProps) {
     >
       <div className="px-6 pt-8 pb-6">
         <Link href="/" className="flex items-center gap-2 cursor-pointer">
-          <img src="/assets/everyclinic-logo.svg" alt="EveryClinic" className="h-8 w-auto object-contain" />
+          <img src="/assets/everyclinic-logo.png" alt="EveryClinic" className="h-8 w-auto object-contain" />
         </Link>
       </div>
 
