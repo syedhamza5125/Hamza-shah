@@ -18,7 +18,7 @@ export async function POST(request: Request) {
     const fakeUser = {
       id: "admin-1",
       email,
-      first_name: "Platform",
+      first_name: "Plateform",
       last_name: "Admin",
       role: "ADMIN",
     };
