@@ -42,32 +42,13 @@ export default function Sidebar({ userName }: SidebarProps) {
       style={{ borderRight: "1.28px solid #EBEBEC" }}
     >
       <div className="px-6 pt-8 pb-6">
-        <Link href="/" className="flex items-center gap-2 cursor-pointer">
+        <Link href="/" className="flex flex-col items-center  cursor-pointer">
           <img src="/assets/everyclinic-logo.png" alt="EveryClinic" className="h-8 w-auto object-contain" />
+            <div className="text-[11px] text-slate-800 font-medium ml-22">Admin side</div>
         </Link>
       </div>
 
-      <div className="px-6 mb-8">
-        <div
-          className="flex items-center justify-between p-3 rounded-[12px] bg-white"
-          style={{
-            border: "1.28px solid #EBEBEC",
-            boxShadow: "0px 5.12px 5.12px 0px rgba(230, 229, 234, 0.3)",
-          }}
-        >
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-[#0867F9] text-white flex items-center justify-center font-bold text-[14px] flex-shrink-0">
-              {userName ? userName.charAt(0).toUpperCase() : "A"}
-            </div>
-            <div className="flex flex-col">
-              <span className="font-bold text-[15px] text-[#191C21] font-jakarta leading-tight truncate w-[110px]">
-                {userName || "Admin"}
-              </span>
-              <span className="text-[12px] text-[#4A5565] font-jakarta mt-0.5">Platform Admin</span>
-            </div>
-          </div>
-        </div>
-      </div>
+     
 
       <div className="px-6 flex-1 overflow-y-auto">
         <div className="space-y-6">
@@ -96,8 +77,8 @@ export default function Sidebar({ userName }: SidebarProps) {
               </Link>
 
               <Link
-                href="/Clinicmangements"
-                className={`flex items-center gap-3 px-4 py-3.5 rounded-[12px] transition-colors ${isActive("/Clinicmangements") ? "bg-[#0867F9] text-white" : "text-[#4A5565] hover:bg-blue-50"}`}
+                href="/Clinic-mangements"
+                className={`flex items-center gap-3 px-4 py-3.5 rounded-[12px] transition-colors ${isActive("/Clinic-mangements") ? "bg-[#0867F9] text-white" : "text-[#4A5565] hover:bg-blue-50"}`}
               >
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
                 <span className="font-medium text-[16px] font-jakarta tracking-[-0.04em] leading-none">Clinic Mangements</span>
