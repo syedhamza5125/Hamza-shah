@@ -34,6 +34,30 @@ export default function Searchtabe() {
       email: "example@gmail.com",
       country: "USA",
     },
+     {
+      id: "northgate-dermatology",
+      clinic: "Northgate Dermatology",
+      date: "2/5/2020 06:24 AM",
+      owner: "Awais Alex",
+      email: "example@gmail.com",
+      country: "UK",
+    },
+    {
+      id: "park-side-woman",
+      clinic: "Park Side Woman",
+      date: "5/8/2020 10:30 AM",
+      owner: "Awais Alex",
+      email: "example@gmail.com",
+      country: "Pakistan",
+    },
+    {
+      id: "pak-side-woman",
+      clinic: "Pak Side Woman",
+      date: "7/12/2020 09:15 AM",
+      owner: "Awais Alex",
+      email: "example@gmail.com",
+      country: "USA",
+    },
   ];
 
   return (
@@ -69,7 +93,7 @@ export default function Searchtabe() {
               Filter
             </label>
 
-            <select className="border border-slate-200 p-2.5 rounded-xl text-sm bg-white w-full appearance-none">
+            <select className="border border-slate-200 p-2.5 rounded-xl text-sm bg-white w-full ">
               <option>All</option>
               <option>UK</option>
               <option>Pakistan</option>
@@ -83,8 +107,8 @@ export default function Searchtabe() {
               Filter by Date
             </label>
 
-            <select className="border border-slate-200 p-2.5 rounded-xl text-sm bg-white w-full appearance-none">
-              <option>All Dates</option>
+            <select className="border border-slate-200 p-2.5 rounded-xl text-sm bg-white w-full ">
+              <option><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-calendar-days-icon lucide-calendar-days"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg> All Dates</option>
               <option>2020</option>
               <option>2021</option>
               <option>2022</option>

@@ -18,11 +18,6 @@ export default async function ClientDetailPage({
       {/* Hero Section */}
       <HeroSection id={id} />
 
-      {/* Stats Cards */}
-      <Statesection />
-
-      {/* Detail Cards */}
-      <Cardsection />
 
     </div>
   );
